@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Sahana Birakabbi, Computer Science and Engineering graduate and aspiring Python developer.">
+  <title>Sahana Birakabbi | Portfolio</title>
+  <style>
+    :root {
+      --navy: #172554;
+      --blue: #2563eb;
+      --ink: #263248;
+      --muted: #64748b;
+      --paper: #ffffff;
+      --bg: #f4f6fb;
+      --line: #dbe4f0;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.7;
+    }
+    a { color: var(--blue); }
+    .hero {
+      background: linear-gradient(135deg, #172554, #1e40af);
+      color: white;
+      padding: 76px 20px 66px;
+      text-align: center;
+    }
+    .hero .eyebrow { color: #bfdbfe; font-weight: bold; letter-spacing: 2px; text-transform: uppercase; }
+    .hero h1 { font-size: clamp(2.2rem, 6vw, 3.6rem); line-height: 1.2; margin: 12px 0; }
+    .hero p { max-width: 720px; margin: 8px auto; }
+    .hero .role { font-size: 1.2rem; font-weight: bold; }
+    .button {
+      display: inline-block; margin: 22px 8px 0; padding: 10px 20px;
+      border-radius: 7px; background: white; color: var(--navy);
+      text-decoration: none; font-weight: bold;
+    }
+    .button.outline { background: transparent; border: 1px solid #bfdbfe; color: white; }
+    nav {
+      position: sticky; top: 0; z-index: 5; background: #102044;
+      padding: 13px 12px; text-align: center;
+    }
+    nav a { color: white; text-decoration: none; margin: 0 12px; font-size: .95rem; }
+    nav a:hover { color: #bfdbfe; }
+    main { width: min(940px, calc(100% - 32px)); margin: 30px auto; }
+    section {
+      background: var(--paper); padding: 28px; margin: 22px 0;
+      border: 1px solid var(--line); border-radius: 13px;
+      box-shadow: 0 5px 18px rgba(23, 37, 84, .045);
+      scroll-margin-top: 75px;
+    }
+    h2 { color: var(--navy); font-size: 1.55rem; margin-bottom: 14px; }
+    h3 { color: #1e3a5f; margin-bottom: 5px; }
+    .intro { color: var(--muted); }
+    .skill-grid, .project-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 14px;
+    }
+    .skill, .project {
+      background: #f8faff; border: 1px solid var(--line);
+      border-radius: 9px; padding: 16px;
+    }
+    .skill p, .project p { color: var(--muted); }
+    .project { display: flex; flex-direction: column; }
+    .project p { flex: 1; }
+    .tag {
+      display: inline-block; margin-top: 10px; padding: 3px 9px;
+      background: #e8efff; color: #1e40af; border-radius: 20px; font-size: .82rem;
+    }
+    .education { border-left: 4px solid var(--blue); padding-left: 16px; }
+    .contact-links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 12px; }
+    .contact-links a {
+      display: inline-block; padding: 9px 14px; border: 1px solid var(--line);
+      border-radius: 7px; text-decoration: none; background: #f8faff;
+    }
+    footer { background: #102044; color: #dbeafe; text-align: center; padding: 22px; }
+    @media (max-width: 600px) {
+      nav a { display: inline-block; margin: 4px 7px; }
+      section { padding: 21px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <p class="eyebrow">Personal Portfolio</p>
+    <h1>Hi, I'm Sahana Birakabbi</h1>
+    <p class="role">Computer Science and Engineering Graduate | Aspiring Python Developer</p>
+    <p>I'm passionate about software development, Python programming, and learning new technologies. I enjoy building applications, solving problems, and improving my technical skills.</p>
+    <a class="button" href="#projects">View My Projects</a>
+    <a class="button outline" href="#contact">Contact Me</a>
+  </header>
+
+  <nav aria-label="Main navigation">
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#education">Education</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <main>
+    <section id="about">
+      <h2>About Me</h2>
+      <p>I am a Computer Science and Engineering graduate from Visvesvaraya Technological University (VTU). I am interested in Python development and software engineering. I enjoy building applications, solving problems, and continuously learning new technologies.</p>
+    </section>
+
+    <section id="skills">
+      <h2>Technical Skills</h2>
+      <div class="skill-grid">
+        <article class="skill"><h3>Programming Languages</h3><p>Python, JavaScript</p></article>
+        <article class="skill"><h3>Web Technologies</h3><p>HTML, CSS, Django</p></article>
+        <article class="skill"><h3>Database</h3><p>SQL</p></article>
+        <article class="skill"><h3>Tools</h3><p>Git, GitHub, Jupyter Notebook, Claude</p></article>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="project-grid">
+        <article class="project"><h3>Finance Tracker</h3><p>A Python project for managing and tracking financial records.</p><span class="tag">Python</span></article>
+        <article class="project"><h3>Student Marks Manager</h3><p>A Python project for maintaining student marks.</p><span class="tag">Python</span></article>
+        <article class="project"><h3>ATM System</h3><p>A Python project simulating basic ATM operations.</p><span class="tag">Python</span></article>
+        <article class="project"><h3>Bank Management System</h3><p>A Python project for managing basic banking operations.</p><span class="tag">Python</span></article>
+        <article class="project"><h3>Domino's Ordering System</h3><p>A Python-based food ordering application.</p><span class="tag">Python</span></article>
+        <article class="project"><h3>Student Database Management System</h3><p>A database project for managing student information.</p><span class="tag">SQL</span></article>
+        <article class="project"><h3>Employee Management System</h3><p>A database project for managing employee information.</p><span class="tag">SQL</span></article>
+        <article class="project"><h3>Library Management System</h3><p>A database project for managing library records.</p><span class="tag">SQL</span></article>
+        <article class="project"><h3>Hospital Management System</h3><p>A database project for managing hospital records.</p><span class="tag">SQL</span></article>
+        <article class="project"><h3>Online Shopping Database System</h3><p>A database project for managing online shopping records.</p><span class="tag">SQL</span></article>
+        <article class="project"><h3>Event Management System</h3><p>A campus event management application for students, organizers, and administrators.</p><span class="tag">Web Development</span></article>
+      </div>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <div class="education">
+        <h3>Bachelor of Technology – Computer Science and Engineering</h3>
+        <p>Visvesvaraya Technological University (VTU)</p>
+        <p><strong>CGPA:</strong> 8.34</p>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Connect With Me</h2>
+      <p>Feel free to reach out or connect with me professionally.</p>
+      <div class="contact-links">
+        <a href="mailto:sahana.beerakabbi@gmail.com">Email Me</a>
+        <a href="https://www.linkedin.com/in/sahana-beerakabbi-b74087396/" target="_blank" rel="noopener noreferrer">LinkedIn Profile</a>
+        <a href="https://github.com/sahanabeerakabbi99" target="_blank" rel="noopener noreferrer">GitHub Profile</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Sahana Birakabbi. Personal Portfolio.</p>
+  </footer>
+</body>
+</html>
